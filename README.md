@@ -1,4 +1,4 @@
-# Portrait Changer
+# Portrait Changer 1.0.7c
 
 Portrait Changer adds an Intel screen for changing the portraits, names, and genders of the main character, officers, administrators, and NPCs at the current planet or station.
 
@@ -9,10 +9,10 @@ This is an English translation and fork of the Chinese 1.0.7 release, which was 
 
 ## Requirements
 
-- Starsector 0.98a-RC8
-- LunaLib
+- Starsector 0.98.5a-RC9 with LunaLib 2.1.0
+- Starsector 0.98a-RC8 with LunaLib 2.0.5 also works with the same JAR. The launcher may show a version mismatch because the mod declares 0.98.5a-RC9.
 
-Nexerelin is optional at runtime but is required when compiling the mod. SimpleIndustryOptionProvider is optional and only enables the player-colony contact shortcut.
+Nexerelin is optional at runtime but is required when compiling the mod. Use Nexerelin 0.12.3b if enabling the integration on Starsector 0.98.5a. SimpleIndustryOptionProvider is optional and only enables the player-colony contact shortcut.
 
 ## Installation
 

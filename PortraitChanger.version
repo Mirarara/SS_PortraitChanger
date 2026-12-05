@@ -5,8 +5,8 @@
   "modVersion": {
     "major": 1,
     "minor": 0,
-    "patch": "7b"
+    "patch": "7c"
   },
-  "starsectorVersion": "0.98a-RC8",
-  "directDownloadURL": "https://github.com/Mirarara/SS_PortraitChanger/releases/download/v1.0.7b/PortraitChanger-1.0.7b.zip"
+  "starsectorVersion": "0.98.5a-RC9",
+  "directDownloadURL": "https://github.com/Mirarara/SS_PortraitChanger/releases/download/v1.0.7c/PortraitChanger-1.0.7c.zip"
 }

@@ -358,7 +358,15 @@ class PortraitChangerIntel : BaseIntelPlugin() {
 
     private fun buildPortraitPool(): Set<String> {
         val portraits = LinkedHashSet<String>()
-        portraits += Global.getSector().playerFaction.getPortraits(gender).items
+        val playerFaction = Global.getSector().playerFaction
+        portraits += playerFaction.getPortraits(gender).items
+        val factionSpec = playerFaction.factionSpec
+        try {
+            if (gender != Gender.FEMALE) portraits += factionSpec.malePortraitForNewGame
+            if (gender != Gender.MALE) portraits += factionSpec.femalePortraitForNewGame
+        } catch (_: NoSuchMethodError) {
+            // Starsector 0.98a keeps player portraits in the standard pool.
+        }
         if (PCLunaSettingListener.allFactions) {
             Global.getSector().allFactions.forEach { faction: FactionAPI ->
                 portraits += faction.getPortraits(gender).items
